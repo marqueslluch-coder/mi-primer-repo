@@ -4,8 +4,8 @@ Bienvenido a este repositorio de ejemplo creado con Claude Code.
 
 ## Descripción
 
-Este proyeto es un punto de partida para aprender a usar GitHub con Claude Code.
-Aqui puedes experimentar con ramas, commits y pull requests.
+Este proyecto es un punto de partida para aprender a usar GitHub con Claude Code.
+Aquí puedes experimentar con ramas, commits y pull requests.
 
 ## Cómo empezar
 
@@ -16,5 +16,5 @@ Aqui puedes experimentar con ramas, commits y pull requests.
 
 ## Contribuir
 
-Las contribuciones son bienvenidas. Por favor asegurate de seguir las buenas prácticas
+Las contribuciones son bienvenidas. Por favor asegúrate de seguir las buenas prácticas
 antes de enviar un PR.
